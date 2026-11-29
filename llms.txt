@@ -1,6 +1,6 @@
 # AIgent Operator Kit
 
-> AIgent Operator Kit is a small, MIT-licensed Claude Code plugin with five specialist subagents (Echo, Newton, Hypatia, Iris, Lyra) and an optional context-loader hook. Each agent is one plain Markdown file with least-privilege tools. Built by The AIgent (theaigent.xyz).
+> AIgent Operator Kit is a small, MIT-licensed Claude Code plugin with five specialist subagents (Echo, Newton, Hypatia, Iris, Lyra) and an optional context-loader hook. Each agent is one plain Markdown file with least-privilege tools. Built by The AIgent (theaigent.co).
 
 Operator Kit is the earlier, smaller kit from the team behind aigent-OS. Active development moved to aigent-OS, a Claude Code harness that refreshes its own context instead of compacting. Operator Kit still works and stays MIT licensed. Current release: v2.1.2 (2026-08-08).
 
@@ -69,7 +69,7 @@ It still works and stays MIT licensed. Active development moved to aigent-OS, th
 - [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head): an open-source talking-head video editor that turns one phone clip into a captioned reel.
 - [aeo-seo-geo-marketing](https://github.com/wrg32786/aeo-seo-geo-marketing): a Claude Code and Codex skill for SEO, AEO and GEO.
 - [governed-agent-organizations](https://github.com/wrg32786/governed-agent-organizations): paper and research corpus on governed AI agent organizations.
-- [The AIgent](https://theaigent.xyz): our weekly digest on running Claude Code at scale.
+- [The AIgent](https://theaigent.co): our weekly digest on running Claude Code at scale.
 
 ## Get guidance
 
