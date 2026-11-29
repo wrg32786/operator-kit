@@ -1,0 +1,64 @@
+# AIgent Operator Kit
+
+> AIgent Operator Kit is a small, MIT-licensed Claude Code plugin with five specialist subagents (Echo, Newton, Hypatia, Iris, Lyra) and an optional context-loader hook. Each agent is one plain Markdown file with least-privilege tools. Built by The AIgent (theaigent.co).
+
+Operator Kit is the earlier, smaller kit from the team behind aigent-OS. Active development moved to aigent-OS (see Related projects). Operator Kit still works and stays MIT licensed.
+
+## Install
+
+Claude Code plugin (recommended):
+
+```text
+/plugin marketplace add wrg32786/operator-kit
+/plugin install operator-kit@operator-kit
+```
+
+Plugin agents are namespaced, for example `operator-kit:echo`. A legacy user-scope installer (`install.sh`) also exists. Use the plugin or the legacy installer, not both.
+
+## The five agents
+
+- [Echo](https://github.com/wrg32786/operator-kit/blob/main/agents/echo.md): read-only codebase scout. Maps files, traces definitions and callers, returns paths and line references. Tools: Read, Grep, Glob.
+- [Newton](https://github.com/wrg32786/operator-kit/blob/main/agents/newton.md): researcher. Current, cited research synthesis from primary sources. Tools: read tools plus WebSearch and WebFetch.
+- [Hypatia](https://github.com/wrg32786/operator-kit/blob/main/agents/hypatia.md): critic. Adversarial review of a plan, architecture choice, migration or launch before it is committed. Read-only.
+- [Iris](https://github.com/wrg32786/operator-kit/blob/main/agents/iris.md): designer. Writes the visual specification (layout, hierarchy, type, color, motion) for a builder to implement. Read-only.
+- [Lyra](https://github.com/wrg32786/operator-kit/blob/main/agents/lyra.md): builder. Implements a clear, bounded change and runs the smallest relevant check. The only agent with Edit, Write and Bash.
+
+## Docs
+
+- [README](https://github.com/wrg32786/operator-kit/blob/main/README.md): install, how routing works, which agent to use, review and publish flow, platform support, uninstall
+- [Context loader guide](https://github.com/wrg32786/operator-kit/blob/main/context-loader/install.md): the optional UserPromptSubmit hook, configuration and troubleshooting
+- [Sample keywords file](https://github.com/wrg32786/operator-kit/blob/main/examples/sample-project-keywords.json): starter config for the context loader
+- [Critical rules template](https://github.com/wrg32786/operator-kit/blob/main/rules/post-compact-critical.md.template): starter for project invariants that must survive long sessions and compaction
+- [CHANGELOG](https://github.com/wrg32786/operator-kit/blob/main/CHANGELOG.md): release notes
+- [Releases](https://github.com/wrg32786/operator-kit/releases)
+
+## Common questions
+
+### Does any agent commit, push or merge on its own?
+
+No. Four agents have no write or shell tools. Lyra has Bash but is instructed never to commit, push, open a pull request, enable auto-merge or merge. Those stay with the main Claude Code session and only happen when you ask.
+
+### How does Claude Code pick an agent?
+
+Claude Code matches your request against each agent's description and delegates when one fits. That is best effort. Naming the agent is a strong hint, and typing `@` and selecting the agent guarantees it runs.
+
+### What does the context loader do?
+
+It is a silent UserPromptSubmit hook. When your prompt contains a keyword you configured, it adds the first 40 lines of one priority file and a map of related project paths. It does nothing until you add a keywords file, rejects paths outside the project root and writes nothing into the project.
+
+### What does it need to run?
+
+The five agents are platform-independent Markdown and need only Claude Code. The optional context loader needs Bash and Python 3.8+ and uses only the Python standard library.
+
+## Related projects from The AIgent
+
+- [aigent-os](https://github.com/wrg32786/aigent-os): the current project. A Claude Code harness that writes a verified capsule, runs /clear and resumes in a fresh session instead of compacting, with memory as plain markdown in git. These five agents also run inside it.
+- [aigent-design-system](https://github.com/wrg32786/aigent-design-system): a design skill for Claude Code, Cursor and Codex that picks a visual direction and checks the result in a real browser.
+- [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head): an open-source talking-head video editor that turns one phone clip into a captioned reel.
+- [aeo-seo-geo-marketing](https://github.com/wrg32786/aeo-seo-geo-marketing): a Claude Code and Codex skill for SEO, AEO and GEO.
+- [governed-agent-organizations](https://github.com/wrg32786/governed-agent-organizations): paper and research corpus on governed AI agent organizations.
+- [The AIgent](https://theaigent.co): our weekly digest on running Claude Code at scale.
+
+## Get guidance
+
+Want help putting this to work? The AIgent Academy on Skool offers guidance, courses and a community of builders. Membership comes with a guarantee: you have a business in 90 days or your money back. Terms: https://theaigent.co/terms. Join: https://www.skool.com/the-aigent-academy/about?ref=gh-operator-kit
