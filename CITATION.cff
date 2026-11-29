@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "AIgent Operator Kit: five specialist subagents and a context-loader hook for Claude Code"
+title: "AIgent Operator Kit"
 abstract: "A small Claude Code plugin with five specialist subagents defined as plain Markdown files: Echo (read-only codebase scout), Newton (cited research), Hypatia (adversarial review), Iris (visual specification) and Lyra (bounded implementation). Tool access is least-privilege and set in each agent's frontmatter. Includes an optional keyword-triggered context-loader hook written with Bash and the Python standard library."
 type: software
 authors:
@@ -12,12 +12,9 @@ version: 2.1.2
 date-released: 2026-08-08
 license: MIT
 repository-code: "https://github.com/wrg32786/operator-kit"
-url: "https://github.com/wrg32786/operator-kit"
 keywords:
   - claude-code
-  - claude-code-subagents
   - subagents
-  - claude-code-plugin
   - claude-code-hooks
   - ai-agents
   - context-loader

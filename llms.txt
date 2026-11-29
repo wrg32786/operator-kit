@@ -2,7 +2,7 @@
 
 > AIgent Operator Kit is a small, MIT-licensed Claude Code plugin with five specialist subagents (Echo, Newton, Hypatia, Iris, Lyra) and an optional context-loader hook. Each agent is one plain Markdown file with least-privilege tools. Built by The AIgent (theaigent.co).
 
-Operator Kit is the earlier, smaller kit from the team behind aigent-OS. Active development moved to aigent-OS, a Claude Code harness that refreshes its own context instead of compacting. Operator Kit still works and stays MIT licensed. Current release: v2.1.2 (2026-08-08).
+Operator Kit is the earlier, smaller kit from the team behind aigent-OS. Active development moved to aigent-OS (see Related projects). Operator Kit still works and stays MIT licensed.
 
 ## Install
 
@@ -34,17 +34,9 @@ Plugin agents are namespaced, for example `operator-kit:echo`. A legacy user-sco
 
 ## Common questions
 
-### What is AIgent Operator Kit?
-
-A Claude Code plugin that adds five specialist subagents and an optional context-loader hook. Echo maps the codebase, Newton researches, Hypatia challenges the plan, Iris specifies the design and Lyra builds. The agents are plain Markdown files, so you can read and edit every instruction.
-
-### How is it different from the large subagent collections?
-
-It ships five agents, not a catalog. The README's rule is "use one specialist by default, compose only when the task crosses roles." Tool access is set in each agent's frontmatter: Echo, Hypatia and Iris get read tools only, Newton adds web research, and only Lyra can write files or run shell commands.
-
 ### Does any agent commit, push or merge on its own?
 
-No. No Operator Kit agent commits, pushes, opens a pull request, enables auto-merge or merges. Those stay with the main Claude Code session and only happen when you ask.
+No. Four agents have no write or shell tools. Lyra has Bash but is instructed never to commit, push, open a pull request, enable auto-merge or merge. Those stay with the main Claude Code session and only happen when you ask.
 
 ### How does Claude Code pick an agent?
 
@@ -58,10 +50,6 @@ It is a silent UserPromptSubmit hook. When your prompt contains a keyword you co
 
 The five agents are platform-independent Markdown and need only Claude Code. The optional context loader needs Bash and Python 3.8+ and uses only the Python standard library.
 
-### Is Operator Kit still maintained?
-
-It still works and stays MIT licensed. Active development moved to aigent-OS, the full open-source operator system these agents run inside.
-
 ## Related projects from The AIgent
 
 - [aigent-os](https://github.com/wrg32786/aigent-os): the current project. A Claude Code harness that writes a verified capsule, runs /clear and resumes in a fresh session instead of compacting, with memory as plain markdown in git. These five agents also run inside it.
@@ -73,4 +61,4 @@ It still works and stays MIT licensed. Active development moved to aigent-OS, th
 
 ## Get guidance
 
-Want help putting this to work? The AIgent Academy on Skool offers guidance, courses and a community of builders. Membership comes with a guarantee: you have a business in 90 days or your money back. Terms: https://theaigent.co/terms. The full walkthrough is in The AIgent Academy: https://www.skool.com/the-aigent-academy/about?ref=gh-operator-kit.
+Want help putting this to work? The AIgent Academy on Skool offers guidance, courses and a community of builders. Membership comes with a guarantee: you have a business in 90 days or your money back. Terms: https://theaigent.co/terms. Join: https://www.skool.com/the-aigent-academy/about?ref=gh-operator-kit
