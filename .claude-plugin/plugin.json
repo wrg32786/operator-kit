@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "operator-kit",
   "displayName": "AIgent Operator Kit",
-  "version": "2.1.2",
-  "description": "Five focused, least-privilege Claude Code subagents plus an optional keyword-triggered context loader.",
+  "version": "2.2.0",
+  "description": "Five focused, least-privilege Claude Code subagents and matching Agent Skills, plus an optional keyword-triggered context loader.",
   "author": {
     "name": "The AIgent",
     "url": "https://theaigent.xyz"
@@ -15,6 +15,9 @@
     "claude-code",
     "subagents",
     "context-loader",
-    "developer-tools"
+    "developer-tools",
+    "agent-skills",
+    "cursor",
+    "codex"
   ]
 }

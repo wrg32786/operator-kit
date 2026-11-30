@@ -44,6 +44,7 @@ jobs:
           claude plugin details operator-kit@operator-kit > "$RUNNER_TEMP/plugin-details.txt"
           grep -F 'Agents (5)' "$RUNNER_TEMP/plugin-details.txt"
           grep -F 'Hooks (1)' "$RUNNER_TEMP/plugin-details.txt"
+          grep -F 'Skills (6)' "$RUNNER_TEMP/plugin-details.txt"
 
           plugin_root="$(find "$CLAUDE_CONFIG_DIR" -type f -path '*/context-loader/auto-context-load.sh' -print -quit | xargs -r dirname | xargs -r dirname)"
           test -n "$plugin_root"
