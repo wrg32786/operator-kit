@@ -48,7 +48,7 @@ cp agents/*.md ~/.claude/agents/operator-kit/
 
 ### Install as Agent Skills
 
-The same specialists also ship as [Agent Skills](https://agentskills.io) under `skills/`. This is the path for Cursor, Codex, and other compatible agents, and it works in Claude Code too. Use the plugin or the skill install, or both; they share the same briefs.
+The same specialists also ship as [Agent Skills](https://agentskills.io) under `skills/`. The Claude Code plugin already includes those skills alongside the five subagents, so you do not need a separate skill install if you already use the plugin. For Cursor, Codex, and other compatible agents, use the skill install below.
 
 **Claude Code and Cursor** (via the skills CLI):
 

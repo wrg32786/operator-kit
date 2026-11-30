@@ -111,6 +111,7 @@ def test_skills():
     codex = json.loads((ROOT / ".codex-plugin" / "plugin.json").read_text(encoding="utf-8"))
     assert codex["skills"] == "./skills/"
     assert codex["license"] == "MIT"
+    assert codex["version"] == VERSION
 
 
 def test_static_files():
@@ -156,6 +157,7 @@ def test_static_files():
     assert "without cloning Operator Kit" in guide
     assert "## [%s]" % VERSION in changelog
     assert "grep -F \"$version\"" in validate
+    assert "grep -F 'Skills (6)'" in validate
     assert VERSION not in validate
     assert (ROOT / "assets" / "agents" / "operator-roster.webp").is_file()
     assert (ROOT / ".github" / "workflows" / "release.yml").is_file()
