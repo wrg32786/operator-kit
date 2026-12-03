@@ -258,9 +258,17 @@ See [`CHANGELOG.md`](CHANGELOG.md) for release notes.
 
 Want help putting this to work? The AIgent Academy on Skool offers guidance, courses and a community of builders. Membership comes with a guarantee: you have a business in 90 days or your money back. See the [terms](https://theaigent.co/terms). The full walkthrough is in [The AIgent Academy](https://www.skool.com/the-aigent-academy/about?ref=gh-operator-kit).
 
+## Checking the skills
+
+```bash
+python scripts/validate_skills.py
+```
+
+It checks each `SKILL.md` against the [Agent Skills spec](https://agentskills.io/specification): the name has to match its folder and the description has to fit the length limit. The smoke test runs it too, so CI covers it.
+
 ## License
 
-MIT. See [LICENSE](LICENSE). The five agents and their Agent Skills are self-contained; the optional context loader uses only Python’s standard library.
+MIT. See [LICENSE](LICENSE). The skill check borrows the idea of validating skills in CI from [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0); no code was copied. The five agents and their Agent Skills are self-contained; the optional context loader uses only Python’s standard library.
 
 ---
 

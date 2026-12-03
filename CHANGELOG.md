@@ -2,6 +2,12 @@
 
 All notable changes to AIgent Operator Kit are documented here.
 
+## [Unreleased]
+
+### Added
+
+- `scripts/validate_skills.py`, a small check that every `SKILL.md` follows the Agent Skills spec (name matches the folder, description under 1024 characters). It runs in CI. The idea of validating skills in CI comes from google-labs-code/stitch-skills.
+
 ## [2.2.0] - 2026-11-30
 
 ### Added
