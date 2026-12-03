@@ -330,7 +330,8 @@ def test_installer_idempotency_and_migration():
 
 
 def test_skill_spec():
-    run("python3", "scripts/validate_skills.py")
+    result = run("python3", "scripts/validate_skills.py", check=False)
+    assert result.returncode == 0, result.stdout + result.stderr
 
 
 def main():

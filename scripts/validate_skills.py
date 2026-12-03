@@ -65,7 +65,7 @@ def main(argv: list[str]) -> int:
     for f in files:
         for e in check(f):
             bad += 1
-            print(f"{f.relative_to(ROOT)}: {e}")
+            print(f"{f}: {e}")
     print(f"checked {len(files)} skills, {bad} problem(s)")
     return 1 if bad else 0
 
