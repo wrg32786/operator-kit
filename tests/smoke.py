@@ -329,8 +329,13 @@ def test_installer_idempotency_and_migration():
         assert len(list((home / ".claude" / "agents" / "operator-kit").glob("*.md"))) == 5
 
 
+def test_skill_spec():
+    run("python3", "scripts/validate_skills.py")
+
+
 def main():
     tests = [
+        test_skill_spec,
         test_agents,
         test_skills,
         test_static_files,
